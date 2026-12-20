@@ -1,3 +1,7 @@
 /target
 .DS_Store
 *.swp
+
+# Strictly private local files — never commit
+/private/
+private/
